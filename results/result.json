@@ -1,0 +1,17 @@
+{
+ "name": "point_embodied_r1",
+ "group": "VLM",
+ "stage": "S-infer",
+ "verdict": "fail",
+ "reason": "not above pointing at a random object, or answers differ between two runs",
+ "metric": "points on the named object",
+ "value": 0.16,
+ "chance": 0.1667,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.034,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-26 15:23",
+ "notes": "Embodied-R1 3B (Yuan et al. 2025), public weights, bfloat16, greedy decoding, up to 768 new tokens; IffYuan/Embodied-R1-3B-v1; 100 images, 0 without a readable point, 6 with a point on another object; seed 777"
+}
